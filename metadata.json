@@ -1,0 +1,6 @@
+{
+  "name": "Velan Estates — South Chennai Real Estate",
+  "description": "Verified apartments, independent houses, plots, and rentals across Keelkattalai, Madipakkam, and Nanganallur in South Chennai.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
